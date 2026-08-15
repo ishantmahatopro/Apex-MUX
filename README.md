@@ -1,4 +1,4 @@
-# Apex MUX
+<img width="982" height="616" alt="image" src="https://github.com/user-attachments/assets/44d133b0-53b7-4dd2-bae3-96a3952c2434" /># Apex MUX
 
 A custom DaVinci Resolve Speed Editor you can actually build. Mechanical switches, slide pots, and a rotary jog wheel for the fraction of the cost. Starts at **₹13,432 (~$161 USD)** instead of the $450 Blackmagic asks for.
 
@@ -109,6 +109,14 @@ See `firmware/README.md` for full docs and troubleshooting.
 ![Schematic](img/Screenshot%202026-07-16%20172459.png)
 
 ![Final Render](img/apex-mux.png)
+
+<img width="1247" height="667" alt="image" src="https://github.com/user-attachments/assets/29c4ba14-455c-4bb9-85f6-409b05b39114" />
+
+<img width="962" height="650" alt="image" src="https://github.com/user-attachments/assets/c3e944e6-1bea-4fc8-9847-b4c9fd7772f2" />
+
+<img width="982" height="616" alt="image" src="https://github.com/user-attachments/assets/c2d5998e-05cf-42bb-ac9b-82a0b78bbec1" />
+
+<img width="872" height="425" alt="image" src="https://github.com/user-attachments/assets/abf56720-7229-4376-b363-98c40d18fb37" />
 
 ---
 
