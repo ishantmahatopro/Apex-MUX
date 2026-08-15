@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PTA4543-2015DPB103") (type "KiCad") (uri "${KIPRJMOD}/lib/PTA4543-2015DPB103.pretty/PTA4543-2015DPB103.kicad_sym") (options "") (descr ""))
+	(lib (name "TFT-LCD") (type "KiCad") (uri "${KIPRJMOD}/lib/TFT-LCD/TFT-LCD.kicad_sym") (options "") (descr ""))
+)
