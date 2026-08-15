@@ -118,8 +118,6 @@ See `firmware/README.md` for full docs and troubleshooting.
 
 <img width="872" height="425" alt="image" src="https://github.com/user-attachments/assets/abf56720-7229-4376-b363-98c40d18fb37" />
 
-<img width="982" height="616" alt="image" src="https://github.com/user-attachments/assets/44d133b0-53b7-4dd2-bae3-96a3952c2434" /> 
-
 ---
 
 ## License
