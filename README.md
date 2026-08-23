@@ -105,7 +105,7 @@ See `firmware/README.md` for full docs and troubleshooting.
 
 ## Gallery
 
-![PCB Design](img/Screenshot%202026-07-16%20172435.png)
+![PCB Design](img/Screenshot%202026-08-23%20103202.png)
 
 ![Schematic](img/Screenshot%202026-07-16%20172459.png)
 
